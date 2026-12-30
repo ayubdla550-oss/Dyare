@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>·</title>
+  <meta property="og:title" content="·" />
+  <meta property="og:description" content=" " />
+  <style>
+    body {
+      font-family: sans-serif;
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #0d1117;
+      color: #fff;
+    }
+    .diyar-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 26px;
+      font-size: 20px;
+      border: 2px solid #2f81f7;
+      border-radius: 999px;
+      background: #161b22;
+      color: #fff;
+      cursor: pointer;
+    }
+    .diyar-btn:active {
+      transform: scale(0.97);
+      background: #1f6feb;
+    }
+  </style>
+</head>
+<body>
+  <button id="diyarBtn" class="diyar-btn" type="button">🎁 دیارەکە — دەست بنێ</button>
+  <audio id="customAudio" src="86a91b183f1c307270278e686889e7b5.mp4" preload="auto"></audio>
+
+  <script>
+    const btn = document.getElementById('diyarBtn');
+    const audio = document.getElementById('customAudio');
+    btn.addEventListener('click', () => {
+      audio.currentTime = 0;
+      audio.play();
+    });
+  </script>
+</body>
+</html>
